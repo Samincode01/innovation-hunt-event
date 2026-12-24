@@ -10,6 +10,7 @@ export const advisorPlaceholders = [
   { name: "Advisor profile", designation: "To be announced", photo: "" },
 ];
 
+
 export const partnersData = [
   {
     name: "Mekar Lab",
