@@ -1,0 +1,55 @@
+import Link from "next/link";
+import { uiLabels } from "@/data/pagesData";
+
+export default function ActionButton({
+  label,
+  href,
+  outline = false,
+  className = "",
+}) {
+  const classes = ["btn", outline ? "out" : "", className]
+    .filter(Boolean)
+    .join(" ");
+
+  if (!href) {
+    return (
+      <button type="button" className={classes} disabled>
+        {label}
+      </button>
+    );
+  }
+
+  const isExternal = /^https?:\/\//i.test(href);
+  const isSpecial =
+    isExternal ||
+    href.startsWith("mailto:") ||
+    href.startsWith("tel:") ||
+    href.endsWith(".pdf");
+
+  if (isSpecial) {
+    return (
+      <a
+        className={classes}
+        href={href}
+        {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      >
+        {label}
+      </a>
+    );
+  }
+
+  return (
+    <Link className={classes} href={href}>
+      {label}
+    </Link>
+  );
+}
+
+export function RegistrationButton({ url }) {
+  return (
+    <ActionButton
+      label={url ? uiLabels.registerOnPlatform : uiLabels.registrationComingSoon}
+      href={url}
+    />
+  );
+}
