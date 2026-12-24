@@ -101,12 +101,7 @@ export default function PeopleStrips() {
         paused={partnersPaused}
         renderItem={(partner, key) => (
           <div className="partner" key={key}>
-            {partner.logo ? (
-              <img src={partner.logo} alt={partner.name} />
-            ) : (
-              <strong>{partner.name}</strong>
-            )}
-            <small>{partner.role}</small>
+            <img src={encodeURI(partner.logo)} alt={partner.name} />
           </div>
         )}
       />

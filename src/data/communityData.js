@@ -13,14 +13,24 @@ export const advisorPlaceholders = [
 
 export const partnersData = [
   {
-    name: "Mekar Lab",
-    role: "Organizer",
-    logo: "",
+    id: 1,
+    name: "Partner 1",
+    logo: "/partnerlogo/Festogy Green Leaf Logo (1).png",
   },
   {
-    name: "Festogy",
-    role: "Registration & ticketing platform",
-    logo: "",
+    id: 2,
+    name: "Partner 2",
+    logo: "/partnerlogo/images.jfif",
+  },
+  {
+    id: 3,
+    name: "Partner 3",
+    logo: "/partnerlogo/maker lab logo.png",
+  },
+  {
+    id: 4,
+    name: "Partner 4",
+    logo: "/partnerlogo/MEKAR LAB geometric dome lockup.png",
   },
 ];
 
