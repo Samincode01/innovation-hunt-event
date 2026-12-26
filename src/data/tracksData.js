@@ -14,7 +14,7 @@ export const tracksData = [
     id: "showcase",
     title: "Innovation & Project Showcase",
     image: 1,
-    fee: "৳350 – ৳1,200 (1–4 members)",
+    fee: "৳300 – ৳1,200 (1–4 members)",
     eligibility: "School, College and University (Undergraduate)",
     team: "1–4 members",
     teamMax: 4,
@@ -23,7 +23,7 @@ export const tracksData = [
     description:
       "Innovation & Project Showcase is a project presentation competition where students demonstrate original scientific experiments, developed inventions, technological prototypes, data-driven research and practical solutions to real-world problems across eight project themes. The competition focuses on project development, practical implementation, scientific investigation and the demonstration of actual work. School, College and Undergraduate University participants will be evaluated separately within their respective education categories.",
     pricing: [
-      ["1 person", "৳350"],
+      ["1 person", "৳300"],
       ["2 people", "৳600"],
       ["3 people", "৳900"],
       ["4 people", "৳1,200"],
@@ -153,7 +153,7 @@ export const tracksData = [
     id: "robotics",
     title: "Line Follower Robot (LFR) Challenge",
     image: 4,
-    fee: "৳750 solo · ৳1,200 duo · ৳1,500 trio",
+    fee: "৳500 solo · ৳1,000 duo · ৳1,500 trio",
     eligibility: "College and University students",
     team: "1–3 members (Solo, Duo, Trio)",
     teamMax: 3,
@@ -189,11 +189,12 @@ export const tracksData = [
       "Referee's final decision in the event of an unresolved tie.",
     ],
     pricing: [
-      ["Solo (1 participant)", "৳750"],
-      ["Duo (2 participants)", "৳1,200"],
+      ["Solo (1 participant)", "৳500"],
+      ["Duo (2 participants)", "৳1,000"],
       ["Trio (3 participants)", "৳1,500"],
     ],
-    pricingNote: "Registration fees are charged per team.",
+    pricingNote:
+      "Registration fees are calculated at ৳500 per participant, with the total fee determined by team size.",
     rules: [
       "Participants must design and build autonomous line-following robots that comply with the specified size (max 25 × 25 × 25 cm), weight (max 2 kg including batteries) and safety requirements. One competing robot per registered team.",
       "Robots must be fully autonomous, ground-based and wheeled, operating using onboard sensors and onboard battery power. Any suitable controller, sensor, motor or programming platform is permitted. Remote control, external power supply and wired or wireless control during competition runs are strictly prohibited.",
@@ -225,7 +226,7 @@ export const tracksData = [
     id: "pitch",
     title: "Research & Innovation Pitch",
     image: 2,
-    fee: "৳400 solo · ৳700 duo · ৳1,000 trio",
+    fee: "৳350 solo · ৳700 duo · ৳1,050 trio",
     eligibility: "School, College and University (undergraduate)",
     team: "1–3 members",
     teamMax: 3,
@@ -234,9 +235,9 @@ export const tracksData = [
     description:
       "Research & Innovation Pitch is a three-minute idea presentation competition where students present original research ideas, technological concepts, innovative projects or creative solutions to real-world problems. A physical model, working prototype, completed research paper or experimental results are not required.",
     pricing: [
-      ["Solo (1 participant)", "৳400"],
+      ["Solo (1 participant)", "৳350"],
       ["Duo (2 participants)", "৳700"],
-      ["Trio (3 participants)", "৳1,000"],
+      ["Trio (3 participants)", "৳1,050"],
     ],
     rules: [
       "Participants must prepare an abstract in English, not exceeding 250 words, using Times New Roman, 12 pt.",
