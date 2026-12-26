@@ -1,4 +1,5 @@
 // International competition pathways and workshops/seminars.
+import { getGuidebookUrl } from "./guidebooks";
 
 export const opportunitiesData = [
   {
@@ -14,7 +15,7 @@ export const opportunitiesData = [
       "The supplied international project rulebook lists judging on 21 March 2027 at Al Meroz Hotel, Bangkok.",
       "International registration, travel arrangements, fees and qualification are separate from the regional round.",
     ],
-    rulebook: "/assets/IGSO_2027_Project_Rulebook_English.pdf",
+    rulebook: getGuidebookUrl("igso"),
     website: "https://generalscienceolympiad.com",
     interest: "",
     image: "/images/olympiad/science-olympiad.jpg",
@@ -39,7 +40,7 @@ export const opportunitiesData = [
       "2026 guidebook: high school and university participants; teams up to three students plus one supervisor.",
       "2027 rules, location, fees and selection details will be published when confirmed.",
     ],
-    rulebook: "/assets/INNOVERSE_Guidebook.pdf",
+    rulebook: getGuidebookUrl("innoverse"),
     website: "",
     interest: "",
     image: "/images/project/08-applied-science.jpg",

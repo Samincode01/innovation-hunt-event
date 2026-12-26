@@ -1,4 +1,5 @@
 // Competition tracks/segments — update fees, rules, rubrics, prizes, and registration links here.
+import { getGuidebookUrl } from "./guidebooks";
 
 export const trackAliases = {
   programming: "hackathon",
@@ -55,7 +56,7 @@ export const tracksData = [
       "Champion, 1st Runner-up and 2nd Runner-up receive medals and certificates in recognition of their achievements. No cash prize is offered for this segment.",
     international:
       "Eligible selected participants may have the opportunity to participate in IGSO 2027 in Thailand and the planned INNOVERSE 2027 in Indonesia, subject to the respective competitions’ eligibility and selection criteria. International registration, airfare, visa, accommodation and other travel-related expenses shall be borne by the participants.",
-    rulebook: "/assets/Project_Showcase_Guide.pdf",
+    rulebook: getGuidebookUrl("showcase"),
   },
   {
     status: "Registration Coming Soon",
@@ -142,7 +143,7 @@ export const tracksData = [
     pool: "৳15,000",
     awards:
       "Cash prizes, medals and award certificates will be awarded exclusively to the top three winning teams. Cash prize amounts are awarded per winning team.",
-    rulebook: "/assets/Hackathon_Guide.pdf",
+    rulebook: getGuidebookUrl("hackathon"),
   },
   {
     status: "Registration Coming Soon",
@@ -214,7 +215,7 @@ export const tracksData = [
     pool: "৳10,000",
     awards:
       "Cash prizes, medals and award certificates will be awarded exclusively to the top three winning teams. Cash prize amounts are awarded per winning team.",
-    rulebook: "/assets/LFR_Guide.pdf",
+    rulebook: getGuidebookUrl("robotics"),
   },
   {
     status: "Registration Coming Soon",
@@ -266,7 +267,7 @@ export const tracksData = [
       "All registered participants receive a Certificate of Participation. Winners will additionally receive medals in recognition of their achievements. No cash prize is offered for this segment.",
     international:
       "Eligible selected participants may have the opportunity to participate in IGSO 2027 in Thailand and the planned INNOVERSE 2027 in Indonesia, subject to the respective competitions’ eligibility and selection criteria. International registration, airfare, visa, accommodation and other travel-related expenses shall be borne by the participants.",
-    rulebook: "/assets/Research_Innovation_Pitch_Guide.pdf",
+    rulebook: getGuidebookUrl("pitch"),
   },
 ];
 
