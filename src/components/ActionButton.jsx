@@ -20,17 +20,23 @@ export default function ActionButton({
   }
 
   const isExternal = /^https?:\/\//i.test(href);
+  const isPdf = /\.pdf($|\?)/i.test(href);
   const isSpecial =
     isExternal ||
     href.startsWith("mailto:") ||
     href.startsWith("tel:") ||
-    href.endsWith(".pdf");
+    isPdf;
 
   if (isSpecial) {
+    const downloadName = isPdf
+      ? decodeURIComponent(href.split("?")[0].split("/").pop() || "")
+      : undefined;
+
     return (
       <a
         className={classes}
         href={href}
+        {...(isPdf ? { download: downloadName || true } : {})}
         {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       >
         {label}
