@@ -224,7 +224,7 @@ export const tracksData = [
     id: "pitch",
     title: "Research & Innovation Pitch",
     image: 2,
-    fee: "৳400 solo · ৳400 duo · ৳1,000 trio",
+    fee: "৳400 solo · ৳700 duo · ৳1,000 trio",
     eligibility: "School, College and University (undergraduate)",
     team: "1–3 members",
     teamMax: 3,
@@ -234,7 +234,7 @@ export const tracksData = [
       "Research & Innovation Pitch is a three-minute idea presentation competition where students present original research ideas, technological concepts, innovative projects or creative solutions to real-world problems. A physical model, working prototype, completed research paper or experimental results are not required.",
     pricing: [
       ["Solo (1 participant)", "৳400"],
-      ["Duo (2 participants)", "৳400"],
+      ["Duo (2 participants)", "৳700"],
       ["Trio (3 participants)", "৳1,000"],
     ],
     rules: [
