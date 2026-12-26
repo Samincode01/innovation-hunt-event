@@ -114,6 +114,39 @@ export default async function TrackDetailPage({ params }) {
               </article>
             ) : null}
 
+            {track.indicativeThemes ? (
+              <article>
+                <h2>{trackPageData.indicativeThemesHeading}</h2>
+                <div className="pillrow">
+                  {track.indicativeThemes.map((theme) => (
+                    <span className="pill" key={theme}>
+                      {theme}
+                    </span>
+                  ))}
+                </div>
+                <p className="muted" style={{ marginTop: "12px" }}>
+                  {trackPageData.indicativeThemesNote}
+                </p>
+              </article>
+            ) : null}
+
+            {track.robotSpecs ? (
+              <article>
+                <h2>{trackPageData.robotSpecsHeading}</h2>
+                <DataTable rows={track.robotSpecs} />
+              </article>
+            ) : null}
+
+            {track.competitionFormat ? (
+              <article>
+                <h2>{trackPageData.competitionFormatHeading}</h2>
+                <DataTable rows={track.competitionFormat} />
+                {track.competitionFormatNote ? (
+                  <p className="muted">{track.competitionFormatNote}</p>
+                ) : null}
+              </article>
+            ) : null}
+
             <article>
               <h2>{trackPageData.rulesHeading}</h2>
               <ul className="list">
@@ -123,10 +156,34 @@ export default async function TrackDetailPage({ params }) {
               </ul>
             </article>
 
+            {track.scoring ? (
+              <article>
+                <h2>{trackPageData.scoringHeading}</h2>
+                <DataTable rows={track.scoring} />
+                {track.scoringNote ? (
+                  <p className="muted">{track.scoringNote}</p>
+                ) : null}
+              </article>
+            ) : null}
+
+            {track.rankingCriteria ? (
+              <article>
+                <h2>{trackPageData.rankingCriteriaHeading}</h2>
+                <ol className="list">
+                  {track.rankingCriteria.map((criterion) => (
+                    <li key={criterion}>{criterion}</li>
+                  ))}
+                </ol>
+              </article>
+            ) : null}
+
             {track.timeline ? (
               <article>
                 <h2>{trackPageData.timelineHeading}</h2>
                 <DataTable rows={track.timeline} />
+                {track.timelineNote ? (
+                  <p className="muted">{track.timelineNote}</p>
+                ) : null}
               </article>
             ) : null}
 
@@ -147,6 +204,9 @@ export default async function TrackDetailPage({ params }) {
             <article>
               <h2>{trackPageData.feesHeading}</h2>
               <DataTable rows={track.pricing} />
+              {track.pricingNote ? (
+                <p className="muted">{track.pricingNote}</p>
+              ) : null}
             </article>
 
             <article>

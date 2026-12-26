@@ -51,16 +51,16 @@ export const generalPassData = {
 };
 
 export const themesData = [
-  ["AI & Software", "Artificial intelligence, apps, automation and software"],
-  ["Robotics", "Autonomous and intelligent machines"],
-  ["Drones & Aerospace", "Flight systems, space and aerospace"],
-  ["Electronics & IoT", "Sensors, embedded systems and connected devices"],
-  ["Energy & Climate", "Renewables, sustainability and environment"],
-  ["Health & Biotech", "Medical, biological and assistive technology"],
-  ["Agriculture & Food", "Smart farming and food technology"],
+  ["AI & Software", "Artificial intelligence, applications, automation and software."],
+  ["Robotics", "Autonomous and intelligent machines."],
+  ["Drones & Aerospace", "Flight systems, space and aerospace technologies."],
+  ["Electronics & IoT", "Sensors, embedded systems and connected devices."],
+  ["Energy & Climate", "Renewable energy, sustainability and environmental solutions."],
+  ["Health & Biotech", "Medical, biological and assistive technologies."],
+  ["Agriculture & Food", "Smart farming and food technology."],
   [
     "Applied Science",
-    "Chemistry, materials, mechanics and other applied sciences",
+    "Chemistry, materials, mechanics and other applied sciences.",
   ],
 ];
 
@@ -77,6 +77,6 @@ export const updatesData = [
   },
   {
     title: "Four competition segments announced",
-    text: "Explore confirmed fees, guidelines and prize pools. Hackathon preliminary entry is free; LFR Early Bird deadline to be announced.",
+    text: "Explore updated fees, guidelines and prize pools. Hackathon online preliminary submissions open 27 December 2026 (free entry); LFR offers Solo, Duo and Trio team categories.",
   },
 ];
