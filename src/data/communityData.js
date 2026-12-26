@@ -24,11 +24,6 @@ export const partnersData = [
   },
   {
     id: 3,
-    name: "Partner 3",
-    logo: "/partnerlogo/maker lab logo.png",
-  },
-  {
-    id: 4,
     name: "Partner 4",
     logo: "/partnerlogo/MEKAR LAB geometric dome lockup.png",
   },
