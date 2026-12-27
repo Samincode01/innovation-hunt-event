@@ -240,7 +240,10 @@ export default async function TrackDetailPage({ params }) {
               <br />
               {trackPageData.sideVenueLine}
             </p>
-            <RegistrationButton url={track.registration} />
+            <RegistrationButton
+              url={track.registration}
+              label={track.registrationLabel}
+            />
             <ActionButton
               label={trackPageData.sideRulebookLabel}
               href={track.rulebook}

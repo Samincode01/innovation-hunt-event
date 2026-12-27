@@ -30,7 +30,8 @@ export const generalPassData = {
   feeSubtext: "Per visitor · non-competitor",
   ctaLabel: "View General Attendee Pass",
   ctaHref: "/general",
-  registration: "",
+  registration:
+    "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round",
   benefits: [
     "Lunch",
     "Event T-shirt",

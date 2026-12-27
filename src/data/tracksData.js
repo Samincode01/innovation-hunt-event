@@ -60,8 +60,10 @@ export const tracksData = [
     rulebook: getGuidebookUrl("showcase"),
   },
   {
-    status: "Registration Coming Soon",
-    registration: "",
+    status: "Registration Open",
+    registration:
+      "https://docs.google.com/forms/d/e/1FAIpQLSfb5PTk4sBh_TSYC1FtRuhAjrp6bkStF_3wUBBM0FGnO4ulmA/viewform?usp=publish-editor",
+    registrationLabel: "Register Now",
     result: "",
     benefits: [
       "Digital Certificate of Participation (Online Preliminary Round)",

@@ -51,10 +51,12 @@ export default function ActionButton({
   );
 }
 
-export function RegistrationButton({ url }) {
+export function RegistrationButton({ url, label }) {
   return (
     <ActionButton
-      label={url ? uiLabels.registerOnPlatform : uiLabels.registrationComingSoon}
+      label={
+        url ? label || uiLabels.registerOnPlatform : uiLabels.registrationComingSoon
+      }
       href={url}
     />
   );
