@@ -8,7 +8,8 @@ export const trackAliases = {
 export const tracksData = [
   {
     status: "Registration Coming Soon",
-    registration: "",
+    registration:
+      "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round",
     result: "",
     benefits: ["Lunch", "Certificate of Participation"],
     id: "showcase",
@@ -147,7 +148,8 @@ export const tracksData = [
   },
   {
     status: "Registration Coming Soon",
-    registration: "",
+    registration:
+      "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round",
     result: "",
     benefits: ["Lunch", "Official Event T-shirt", "Certificate of Participation"],
     id: "robotics",
@@ -220,7 +222,8 @@ export const tracksData = [
   },
   {
     status: "Registration Coming Soon",
-    registration: "",
+    registration:
+      "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round",
     result: "",
     benefits: ["Lunch", "Official event T-shirt", "Certificate of Participation"],
     id: "pitch",
