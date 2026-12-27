@@ -47,7 +47,7 @@ export const generalPassData = {
     benefitsHeading: "What you receive",
     infoHeading: "Event information",
     sideHeading: "Visitor pass",
-    sideNote: "Registration links will be announced soon.",
+    sideNote: "",
   },
 };
 
