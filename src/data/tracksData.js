@@ -62,8 +62,7 @@ export const tracksData = [
   {
     status: "Registration Open",
     registration:
-      "https://docs.google.com/forms/d/e/1FAIpQLSfb5PTk4sBh_TSYC1FtRuhAjrp6bkStF_3wUBBM0FGnO4ulmA/viewform?usp=publish-editor",
-    registrationLabel: "Register Now",
+      "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round/activities/hackathon-online-preliminary-round-06e010c9",
     result: "",
     benefits: [
       "Digital Certificate of Participation (Online Preliminary Round)",
