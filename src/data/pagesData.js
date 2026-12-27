@@ -113,7 +113,7 @@ export const registrationData = {
   breadcrumb: "Competition Registration",
   feesHeading: "Competition entry fees",
   feesDescription:
-    "Registration links will be announced soon. Select a segment for its full pricing and rules.",
+    " Select a segment for its full pricing and rules.",
 };
 
 export const roundPageData = {
@@ -169,7 +169,7 @@ export const trackPageData = {
   sideVenueLine: "Venue: To Be Confirmed",
   sideRulebookLabel: "Download Rulebook (PDF)",
   sideDisclaimer:
-    "No payment is collected on this website. Registration links will be announced soon.",
+    "No payment is collected on this website.",
   cardFeeLabel: "Registration fee",
   cardActionLabel: "Details",
 };
