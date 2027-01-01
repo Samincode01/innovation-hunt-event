@@ -5,7 +5,7 @@ export const roundData = {
   name: "The Innovation Hunt",
   season: "Season 01 / 2027",
   label: "Noakhali Regional Round",
-  date: "29 January 2027",
+  date: "TBA",
   time: "Full schedule to be announced",
   venue: "To Be Confirmed",
   status: "Registration Coming Soon",
@@ -14,7 +14,7 @@ export const roundData = {
   partnerStatus: "",
   registration: "",
   schedule: [
-    ["Event day", "29 January 2027"],
+    ["Event day", "TBA"],
     ["Competition schedule", "To be announced"],
     ["Venue", "To Be Confirmed"],
   ],
@@ -30,8 +30,7 @@ export const generalPassData = {
   feeSubtext: "Per visitor · non-competitor",
   ctaLabel: "View General Attendee Pass",
   ctaHref: "/general",
-  registration:
-    "https://www.festogy.com/events/the-innovation-hunt-season-1-2027-noakhali-regional-round",
+  registration: "",
   benefits: [
     "Lunch",
     "Event T-shirt",
@@ -73,7 +72,7 @@ export const projectLevelsData = [
 
 export const updatesData = [
   {
-    title: "Noakhali Regional Round · 29 January 2027",
+    title: "Noakhali Regional Round · TBA",
     text: "Venue, registration links and full event schedule will be announced soon.",
   },
   {

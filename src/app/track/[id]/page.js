@@ -236,7 +236,7 @@ export default async function TrackDetailPage({ params }) {
             <div className="status">{trackPageData.sideStatusLabel}</div>
             <h3>{track.fee}</h3>
             <p>
-              {trackPageData.sideDateLine}
+              {track.date || trackPageData.sideDateLine}
               <br />
               {trackPageData.sideVenueLine}
             </p>

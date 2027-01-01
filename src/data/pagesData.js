@@ -19,7 +19,7 @@ export const homeData = {
     description:
       "Compete, showcase original ideas and take the next step toward international opportunities.",
     facts: [
-      { label: "EVENT DATE", value: "29 January 2027" },
+      { label: "EVENT DATE", value: "TBA" },
       { label: "VENUE", value: "To Be Confirmed" },
       { label: "COMPETITION", value: "4 segments" },
     ],
@@ -109,7 +109,7 @@ export const competitionsData = {
 
 export const registrationData = {
   title: "Registration & pricing",
-  subtitle: "Noakhali Regional Round · 29 January 2027",
+  subtitle: "Noakhali Regional Round · TBA",
   breadcrumb: "Competition Registration",
   feesHeading: "Competition entry fees",
   feesDescription:
@@ -165,7 +165,7 @@ export const trackPageData = {
   internationalCtaLabel: "Explore international opportunities",
   internationalCtaHref: "/opportunities",
   sideStatusLabel: "Registration",
-  sideDateLine: "29 January 2027",
+  sideDateLine: "TBA",
   sideVenueLine: "Venue: To Be Confirmed",
   sideRulebookLabel: "Download Rulebook (PDF)",
   sideDisclaimer:
