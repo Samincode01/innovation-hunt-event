@@ -9,6 +9,8 @@ import PrizeBlock from "@/components/PrizeBlock";
 import DataTable from "@/components/DataTable";
 import BenefitsList from "@/components/BenefitsList";
 import ActionButton, { RegistrationButton } from "@/components/ActionButton";
+import ScienceOlympiadPage from "@/components/ScienceOlympiadPage";
+import HackTheNormPage from "@/components/HackTheNormPage";
 
 export function generateStaticParams() {
   return [
@@ -33,6 +35,14 @@ export default async function TrackDetailPage({ params }) {
 
   if (!track) {
     notFound();
+  }
+
+  if (track.id === "science-olympiad-2027") {
+    return <ScienceOlympiadPage />;
+  }
+
+  if (track.id === "hack-the-norm-2027") {
+    return <HackTheNormPage />;
   }
 
   return (
