@@ -275,6 +275,187 @@ export const tracksData = [
       "Eligible selected participants may have the opportunity to participate in IGSO 2027 in Thailand and the planned INNOVERSE 2027 in Indonesia, subject to the respective competitions’ eligibility and selection criteria. International registration, airfare, visa, accommodation and other travel-related expenses shall be borne by the participants.",
     rulebook: getGuidebookUrl("pitch"),
   },
+  {
+    status: "Registration Coming Soon",
+    registration: "",
+    date: "29 January 2027",
+    venue: "Mode: Fully Online (Google Meet)",
+    result: "",
+    benefits: [
+      "Digital Certificate of Participation (Online Preliminary Round)",
+      "Digital Certificate of Participation (Online Final Round)",
+      "Opportunity to compete for cash prizes (Online Final Round)",
+    ],
+    id: "hack-the-norm-2027",
+    title: "HACK THE NORM 2027",
+    image: 3,
+    fee: "Free preliminary · Final fee To Be Announced",
+    eligibility:
+      "College and University (Undergraduate) students; cross-institution teams allowed",
+    team: "1–3 members · Fully Online",
+    teamMax: 3,
+    summary:
+      "Break the Norm. Build the Future. Pitch your idea in the free preliminary round, qualify for the online final, and present your working prototype to a panel of judges.",
+    description:
+      "HACK THE NORM 2027 is a fully online hackathon presented by The Innovation Hunt, where students collaborate to design and develop innovative digital solutions to real-world problems. The competition consists of a free online preliminary round followed by an online final round. The top 30 teams are expected to qualify for the final round, subject to revision by the organizing authority. Selected finalist teams will develop a functional prototype, submit their project files before the announced deadline, and present their solutions live before a panel of judges through Google Meet. Only selected finalist teams will be required to complete the final registration process and pay the applicable registration fee.",
+    indicativeThemes: [
+      "Sustainability",
+      "Campus Life",
+      "Health",
+      "Digital Bangladesh",
+    ],
+    indicativeThemesNote:
+      "Detailed final-round instructions, including any applicable theme or problem statement, will be communicated to selected finalist teams before the final submission deadline.",
+    pricing: [
+      ["Online Preliminary Round", "Free"],
+      ["Online Final Round (Selected Finalist Teams)", "To Be Announced"],
+    ],
+    pricingNote:
+      "Only selected finalist teams will be required to pay the final registration fee.",
+    rules: [
+      "Participants must submit their original project abstract (PDF, maximum two pages) or a 3 to 5 minute pitch video through the official submission form before the announced deadline, including team name, team members' details, institution names and the submitted document or video link.",
+      "Copied submissions or fully AI-generated work without original contribution will result in disqualification.",
+      "Preliminary judging scores will be averaged. In the event of a tie, priority will be given to the solution idea, followed by problem clarity and the referee's decision.",
+      "Selected finalist teams must complete their final registration and fee payment by 22 January 2027.",
+      "All final project files, working prototypes and supporting materials must be submitted by 27 January 2027.",
+      "Participants may use any programming language, framework or open-source library. All third-party components must be appropriately credited.",
+      "Participants must ensure access to a suitable computer, stable internet connection and necessary equipment for their online presentation.",
+      "Each team must submit a GitHub or Google Drive project link, along with either a demonstration video not exceeding two minutes or a five-slide presentation.",
+      "Finalist teams must join Google Meet according to their assigned presentation schedule.",
+      "Each team will have three minutes to present its solution, followed by two minutes of questions from the judges.",
+      "Teams must be prepared to demonstrate their working prototype and share their screen if requested by the judging panel.",
+      "In the event of a tie during final judging, priority will be given to the working prototype, followed by problem identification and innovation, and the referee's decision.",
+      "Plagiarism or copying another team's work will result in disqualification.",
+      "The organizing authority reserves the right to revise the schedule or competition rules with notice. The judges' decisions shall be final.",
+    ],
+    timeline: [
+      ["27 December 2026", "Online preliminary submissions open"],
+      ["15 January 2027, 11:59 PM", "Online preliminary submission deadline"],
+      ["16–17 January 2027", "Preliminary judging and evaluation"],
+      ["18 January 2027", "Selected finalists announced via email"],
+      ["22 January 2027, 11:59 PM", "Finalist registration and fee payment deadline"],
+      ["27 January 2027, 11:59 PM", "Final project submission deadline"],
+      ["28 January 2027", "Final presentation schedule publication"],
+      ["29 January 2027, 5:30 PM", "Google Meet link activation"],
+      ["29 January 2027, 6:00–11:00 PM", "Online final presentations and judging"],
+      ["30 January 2027", "Official result publication"],
+    ],
+    timelineNote:
+      "All published times are in Bangladesh Standard Time (BST, UTC+6). Individual presentation schedules and joining instructions will be shared with selected finalist teams.",
+    preliminaryRubric: [
+      ["Problem Clarity", "25%"],
+      ["Solution Idea", "30%"],
+      ["Feasibility", "25%"],
+      ["Presentation Clarity", "20%"],
+      ["Total", "100%"],
+    ],
+    rubric: [
+      ["Problem Identification and Innovation", "30%"],
+      ["Working Prototype and Technical Implementation", "30%"],
+      ["Feasibility and Impact", "20%"],
+      ["Presentation and Demo", "20%"],
+      ["Total", "100%"],
+    ],
+    prizes: [
+      ["Champion", "To Be Announced"],
+      ["1st Runner-up", "To Be Announced"],
+      ["2nd Runner-up", "To Be Announced"],
+    ],
+    pool: "To Be Announced",
+    awards:
+      "Cash prizes will be awarded exclusively to the top three winning teams. The total cash prize pool and individual prize amounts will be announced later. Cash prizes will be awarded per winning team.",
+    eventDetails: [
+      ["Event", "HACK THE NORM 2027"],
+      ["Presented by", "The Innovation Hunt"],
+      ["Competition Mode", "Fully Online"],
+      ["Final Judging Platform", "Google Meet"],
+      ["Final Judging Date", "29 January 2027"],
+      ["Time", "6:00 PM – 11:00 PM (BST)"],
+      ["Result Publication", "30 January 2027"],
+    ],
+    rulebook: getGuidebookUrl("hack-the-norm-2027"),
+  },
+  {
+    status: "Registration Coming Soon",
+    registration: "",
+    date: "To Be Announced",
+    venue: "Mode: Fully Online (Nationwide · Bangladesh)",
+    result: "",
+    benefits: [],
+    id: "science-olympiad-2027",
+    title: "Science Olympiad 2027",
+    image: 6,
+    fee: "To Be Announced",
+    eligibility:
+      "Classes 6–12 or equivalent (Mathematics, Physics, Chemistry & Biology)",
+    team: "Fully Online",
+    teamMax: 1,
+    summary:
+      "Think Deeper. Discover More. Challenge your scientific understanding, sharpen your problem-solving skills, and compete with students across Bangladesh in a fully online Olympiad.",
+    description:
+      "Science Olympiad 2027 is a nationwide online academic competition presented by The Innovation Hunt, designed to encourage scientific curiosity, logical reasoning and problem-solving among school and college students. Participants will compete in subject- and educational-level-specific online assessments in Mathematics, Physics, Chemistry and Biology. Questions and assessment requirements will be appropriate to the participating educational level. The competition will be conducted entirely online, and participants from across Bangladesh are welcome to join. The official registration process, examination schedule, detailed assessment format and rules will be announced before the competition opens.",
+    olympiadCategories: [
+      ["Junior (Classes 6–8)", "Mathematics"],
+      [
+        "Secondary (Classes 9–10)",
+        "Mathematics, Physics, Chemistry & Biology",
+      ],
+      [
+        "Higher Secondary (Classes 11–12 or equivalent)",
+        "Mathematics, Physics, Chemistry & Biology",
+      ],
+    ],
+    olympiadCategoriesNote:
+      "University students are not eligible for the currently planned Olympiad categories. The final eligibility and registration requirements will be confirmed in the official rulebook.",
+    assessmentDetails: [
+      ["Competition mode", "Fully Online"],
+      ["Exam platform", "To Be Announced"],
+      ["Question format", "To Be Announced"],
+      ["Exam duration", "To Be Announced"],
+      ["Total marks & scoring", "To Be Announced"],
+      ["Exam language", "To Be Announced"],
+      ["Subject registration limits", "To Be Announced"],
+    ],
+    pricing: [["Science Olympiad 2027", "To Be Announced"]],
+    pricingNote:
+      "Registration fees and payment instructions will be published through the official registration channels once confirmed.",
+    rules: [
+      "Detailed competition rules will be published in the official Olympiad rulebook before registration opens.",
+      "Participants must meet the eligibility requirements for their selected subject and educational level.",
+      "Participants must provide accurate registration and educational information.",
+      "Participants must follow the official examination instructions, approved timings and technical requirements.",
+      "Unauthorized assistance, impersonation, plagiarism or violation of examination rules may result in disqualification.",
+      "Permitted materials, calculator use, online examination procedures, scoring and tie-breaking rules will be specified in the official rulebook.",
+    ],
+    timeline: [
+      ["To Be Announced", "Official competition launch"],
+      ["To Be Announced", "Registration opens"],
+      ["To Be Announced", "Registration deadline"],
+      ["To Be Announced", "Examination schedule publication"],
+      ["To Be Announced", "Online Olympiad examination"],
+      ["To Be Announced", "Official result publication"],
+    ],
+    timelineNote:
+      "Published examination times will be in Bangladesh Standard Time (BST, UTC+6).",
+    prizes: [
+      ["Champion", "To Be Announced"],
+      ["1st Runner-up", "To Be Announced"],
+      ["2nd Runner-up", "To Be Announced"],
+    ],
+    pool: "To Be Announced",
+    awards:
+      "The planned awards include Champion, 1st Runner-up and 2nd Runner-up in every eligible subject-level group. The award format, certificate availability and any additional recognition will be announced with the official competition details.",
+    eventDetails: [
+      ["Event", "Science Olympiad 2027"],
+      ["Presented by", "The Innovation Hunt"],
+      ["Competition mode", "Fully Online"],
+      ["Coverage", "Nationwide · Bangladesh"],
+      ["Exam platform", "To Be Announced"],
+      ["Competition date", "To Be Announced"],
+      ["Registration status", "Coming Soon"],
+    ],
+    rulebook: "",
+  },
 ];
 
 export function getTrackById(id) {

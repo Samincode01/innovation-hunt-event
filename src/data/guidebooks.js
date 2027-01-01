@@ -22,6 +22,11 @@ export const guidebooks = {
     filename: "Research_Innovation_Pitch_Guide.pdf",
     url: "/guidebooks/Research_Innovation_Pitch_Guide.pdf",
   },
+  "hack-the-norm-2027": {
+    id: "hack-the-norm-2027",
+    filename: "HACK_THE_NORM_2027_Rulebook.pdf",
+    url: "/guidebooks/HACK_THE_NORM_2027_Rulebook.pdf",
+  },
   igso: {
     id: "igso",
     filename: "IGSO_2027_Project_Rulebook_English.pdf",

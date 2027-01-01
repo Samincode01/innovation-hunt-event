@@ -125,8 +125,26 @@ export default async function TrackDetailPage({ params }) {
                   ))}
                 </div>
                 <p className="muted" style={{ marginTop: "12px" }}>
-                  {trackPageData.indicativeThemesNote}
+                  {track.indicativeThemesNote ||
+                    trackPageData.indicativeThemesNote}
                 </p>
+              </article>
+            ) : null}
+
+            {track.olympiadCategories ? (
+              <article>
+                <h2>{trackPageData.olympiadCategoriesHeading}</h2>
+                <DataTable rows={track.olympiadCategories} />
+                {track.olympiadCategoriesNote ? (
+                  <p className="muted">{track.olympiadCategoriesNote}</p>
+                ) : null}
+              </article>
+            ) : null}
+
+            {track.assessmentDetails ? (
+              <article>
+                <h2>{trackPageData.assessmentDetailsHeading}</h2>
+                <DataTable rows={track.assessmentDetails} />
               </article>
             ) : null}
 
@@ -209,10 +227,19 @@ export default async function TrackDetailPage({ params }) {
               ) : null}
             </article>
 
-            <article>
-              <h2>{trackPageData.benefitsHeading}</h2>
-              <BenefitsList items={track.benefits} />
-            </article>
+            {track.benefits?.length ? (
+              <article>
+                <h2>{trackPageData.benefitsHeading}</h2>
+                <BenefitsList items={track.benefits} />
+              </article>
+            ) : null}
+
+            {track.eventDetails ? (
+              <article>
+                <h2>{trackPageData.eventDetailsHeading}</h2>
+                <DataTable rows={track.eventDetails} />
+              </article>
+            ) : null}
 
             <article>
               <h2>{trackPageData.awardsHeading}</h2>
@@ -238,7 +265,7 @@ export default async function TrackDetailPage({ params }) {
             <p>
               {track.date || trackPageData.sideDateLine}
               <br />
-              {trackPageData.sideVenueLine}
+              {track.venue || trackPageData.sideVenueLine}
             </p>
             <RegistrationButton
               url={track.registration}
