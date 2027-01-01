@@ -27,6 +27,11 @@ export const guidebooks = {
     filename: "HACK_THE_NORM_2027_Rulebook.pdf",
     url: "/guidebooks/HACK_THE_NORM_2027_Rulebook.pdf",
   },
+  "science-olympiad-2027": {
+    id: "science-olympiad-2027",
+    filename: "Science_Olympiad_2027_Rulebook.pdf",
+    url: "/guidebooks/Science_Olympiad_2027_Rulebook.pdf",
+  },
   igso: {
     id: "igso",
     filename: "IGSO_2027_Project_Rulebook_English.pdf",

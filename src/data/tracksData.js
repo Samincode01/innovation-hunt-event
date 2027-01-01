@@ -454,7 +454,7 @@ export const tracksData = [
       ["Competition date", "To Be Announced"],
       ["Registration status", "Coming Soon"],
     ],
-    rulebook: "",
+    rulebook: getGuidebookUrl("science-olympiad-2027"),
   },
 ];
 
