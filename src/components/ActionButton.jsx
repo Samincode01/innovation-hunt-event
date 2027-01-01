@@ -55,7 +55,9 @@ export function RegistrationButton({ url, label }) {
   return (
     <ActionButton
       label={
-        url ? label || uiLabels.registerOnPlatform : uiLabels.registrationComingSoon
+        url
+          ? label || uiLabels.registerOnPlatform
+          : label || uiLabels.registrationComingSoon
       }
       href={url}
     />

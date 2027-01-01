@@ -53,23 +53,67 @@ export default async function TrackDetailPage({ params }) {
               role="img"
               aria-label={trackPageData.visualAriaLabel}
             />
-            <div className="segment-facts">
-              <div>
-                <small>{trackPageData.eligibilityLabel}</small>
-                <b>{track.eligibility}</b>
+            {track.subjectHero ? (
+              <div className="olympiad-hero" aria-label="Four Olympiad subjects">
+                <div className="olympiad-hero-copy">
+                  <div className="eyebrow">{track.subjectHero.eyebrow}</div>
+                  <h3>
+                    {track.subjectHero.titlePrefix}
+                    <br />
+                    <span>{track.subjectHero.titleHighlight}</span>
+                  </h3>
+                  <p className="muted">{track.subjectHero.description}</p>
+                </div>
+                <div className="subject-grid">
+                  {track.subjectHero.subjects.map((subj) => (
+                    <div className="subject-tile" key={subj.name}>
+                      <span className="subject-mark" aria-hidden="true">
+                        {subj.mark}
+                      </span>
+                      <span className="subject-name">{subj.name}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
-              <div>
-                <small>{trackPageData.teamSizeLabel}</small>
-                <b>{track.team}</b>
-              </div>
+            ) : null}
+            <div
+              className={`segment-facts${track.facts?.length === 3 ? " three" : ""}`}
+            >
+              {track.facts ? (
+                track.facts.map((fact) => (
+                  <div key={fact.label}>
+                    <small>{fact.label}</small>
+                    <b>{fact.value}</b>
+                  </div>
+                ))
+              ) : (
+                <>
+                  <div>
+                    <small>{trackPageData.eligibilityLabel}</small>
+                    <b>{track.eligibility}</b>
+                  </div>
+                  <div>
+                    <small>{trackPageData.teamSizeLabel}</small>
+                    <b>{track.team}</b>
+                  </div>
+                </>
+              )}
             </div>
 
             <article>
               <h2>{trackPageData.overviewHeading}</h2>
+              {track.tagline ? (
+                <p className="track-tagline">{track.tagline}</p>
+              ) : null}
               <p className="muted">{track.description}</p>
             </article>
 
             <PrizeBlock pool={track.pool} prizes={track.prizes} />
+            {track.prizeNote ? (
+              <p className="muted" style={{ marginTop: "-18px", marginBottom: "28px", fontSize: "14px" }}>
+                {track.prizeNote}
+              </p>
+            ) : null}
 
             {track.id === "showcase" ? (
               <>
@@ -131,13 +175,75 @@ export default async function TrackDetailPage({ params }) {
               </article>
             ) : null}
 
-            {track.olympiadCategories ? (
+            {track.categoryCards || track.subjectMatrix ? (
               <article>
                 <h2>{trackPageData.olympiadCategoriesHeading}</h2>
-                <DataTable rows={track.olympiadCategories} />
-                {track.olympiadCategoriesNote ? (
-                  <p className="muted">{track.olympiadCategoriesNote}</p>
+                {track.categoryCards ? (
+                  <div className="category-grid">
+                    {track.categoryCards.map((cat) => (
+                      <div className="mini-panel" key={cat.title}>
+                        <strong>{cat.title}</strong>
+                        <p className="muted">{cat.subtitle}</p>
+                        <small>{cat.note}</small>
+                      </div>
+                    ))}
+                  </div>
                 ) : null}
+                {track.subjectMatrix ? (
+                  <div className="pricing-scroll" style={{ marginTop: "14px" }}>
+                    <table className="data matrix-table">
+                      <thead>
+                        <tr>
+                          {track.subjectMatrix.headers.map((h) => (
+                            <th key={h}>{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {track.subjectMatrix.rows.map((row) => (
+                          <tr key={row[0]}>
+                            {row.map((cell, idx) => (
+                              <td
+                                key={idx}
+                                className={
+                                  idx > 0
+                                    ? cell === "Eligible"
+                                      ? "matrix-yes"
+                                      : "matrix-no"
+                                    : undefined
+                                }
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
+                {track.olympiadCategoriesNote ? (
+                  <p className="muted" style={{ marginTop: "12px" }}>
+                    {track.olympiadCategoriesNote}
+                  </p>
+                ) : null}
+              </article>
+            ) : null}
+
+            {track.formatCards ? (
+              <article>
+                <h2>{trackPageData.competitionFormatHeading}</h2>
+                <div className="format-grid">
+                  {track.formatCards.map((card) => (
+                    <div className="mini-panel" key={card.title}>
+                      <strong>{card.title}</strong>
+                      <p className="muted">{card.description}</p>
+                      {card.meta ? (
+                        <small className="format-meta">{card.meta}</small>
+                      ) : null}
+                    </div>
+                  ))}
+                </div>
               </article>
             ) : null}
 
@@ -167,6 +273,9 @@ export default async function TrackDetailPage({ params }) {
 
             <article>
               <h2>{trackPageData.rulesHeading}</h2>
+              {track.rulesIntro ? (
+                <p className="muted">{track.rulesIntro}</p>
+              ) : null}
               <ul className="list">
                 {track.rules.map((rule) => (
                   <li key={rule}>{rule}</li>
@@ -227,7 +336,19 @@ export default async function TrackDetailPage({ params }) {
               ) : null}
             </article>
 
-            {track.benefits?.length ? (
+            {track.benefitCards ? (
+              <article>
+                <h2>{trackPageData.benefitsHeading}</h2>
+                <div className="format-grid">
+                  {track.benefitCards.map((card) => (
+                    <div className="mini-panel" key={card.title}>
+                      <strong>{card.title}</strong>
+                      <p className="muted">{card.description}</p>
+                    </div>
+                  ))}
+                </div>
+              </article>
+            ) : track.benefits?.length ? (
               <article>
                 <h2>{trackPageData.benefitsHeading}</h2>
                 <BenefitsList items={track.benefits} />
@@ -261,22 +382,89 @@ export default async function TrackDetailPage({ params }) {
 
           <aside className="side">
             <div className="status">{trackPageData.sideStatusLabel}</div>
-            <h3>{track.fee}</h3>
-            <p>
-              {track.date || trackPageData.sideDateLine}
-              <br />
-              {track.venue || trackPageData.sideVenueLine}
-            </p>
-            <RegistrationButton
-              url={track.registration}
-              label={track.registrationLabel}
-            />
-            <ActionButton
-              label={trackPageData.sideRulebookLabel}
-              href={track.rulebook}
-              outline
-            />
-            <p>{trackPageData.sideDisclaimer}</p>
+            {track.sidePanel ? (
+              <>
+                <h3>{track.sidePanel.heading}</h3>
+                {track.sidePanel.subheading ? (
+                  <p className="muted">{track.sidePanel.subheading}</p>
+                ) : null}
+                {track.sidePanel.facts?.length ? (
+                  <dl className="side-facts">
+                    {track.sidePanel.facts.map(([k, v]) => (
+                      <div key={k}>
+                        <dt>{k}</dt>
+                        <dd>{v}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                ) : null}
+                <RegistrationButton
+                  url={track.registration}
+                  label={
+                    track.registration
+                      ? track.registrationLabel
+                      : track.sidePanel.disabledLabel
+                  }
+                />
+                <ActionButton
+                  label={trackPageData.sideRulebookLabel}
+                  href={track.rulebook}
+                  outline
+                />
+                {track.sidePanel.resources?.length ? (
+                  <div className="side-resources">
+                    <div className="side-resources-title">
+                      {track.sidePanel.resourcesTitle}
+                    </div>
+                    {track.sidePanel.resources.map((res) => (
+                      <div key={res.label} className="side-resource-item">
+                        <ActionButton label={res.label} href={res.href || ""} outline />
+                        {res.note ? <small>{res.note}</small> : null}
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+                {track.sidePanel.extraHeading ? (
+                  <div className="side-extra">
+                    <div className="side-resources-title">
+                      {track.sidePanel.extraHeading}
+                    </div>
+                    {track.sidePanel.extraLines?.map((line, i) => (
+                      <div key={line} className={i === 0 ? "side-extra-strong" : "muted"}>
+                        {line}
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+                {track.sidePanel.extraNote ? (
+                  <p className="muted" style={{ fontSize: "13px" }}>
+                    {track.sidePanel.extraNote}
+                  </p>
+                ) : null}
+                <p style={{ fontSize: "13px" }}>
+                  {track.sidePanel.disclaimer || trackPageData.sideDisclaimer}
+                </p>
+              </>
+            ) : (
+              <>
+                <h3>{track.fee}</h3>
+                <p>
+                  {track.date || trackPageData.sideDateLine}
+                  <br />
+                  {track.venue || trackPageData.sideVenueLine}
+                </p>
+                <RegistrationButton
+                  url={track.registration}
+                  label={track.registrationLabel}
+                />
+                <ActionButton
+                  label={trackPageData.sideRulebookLabel}
+                  href={track.rulebook}
+                  outline
+                />
+                <p>{trackPageData.sideDisclaimer}</p>
+              </>
+            )}
           </aside>
         </div>
       </Section>

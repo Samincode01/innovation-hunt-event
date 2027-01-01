@@ -85,3 +85,36 @@ body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",san
 .innovator-photo{width:100%;aspect-ratio:4 / 3;object-fit:cover;object-position:center 20%;border-radius:8px;display:block;margin-bottom:12px}
 @media(max-width:690px){.opportunity-photo img{aspect-ratio:16 / 10}.destination-photo img{aspect-ratio:16 / 9}}
 @media(prefers-reduced-motion:reduce){.opportunity-card:hover .opportunity-photo img{transform:none}}
+
+/* Extended contest detail sections (HACK THE NORM 2027 & Science Olympiad 2027) */
+.segment-facts.three{grid-template-columns:1.3fr 1fr 1fr}
+.track-tagline{color:var(--pink);font-weight:750;font-size:1.1rem;margin:0 0 10px}
+.olympiad-hero{position:relative;overflow:hidden;border:1px solid var(--stroke);border-radius:13px;background:radial-gradient(ellipse at 90% 4%,#56223e 0,transparent 56%),linear-gradient(130deg,#141923,#171d2a 48%,#151018);padding:24px;margin-bottom:17px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.olympiad-hero-copy{max-width:48%}
+.olympiad-hero-copy h3{font-size:clamp(1.65rem,2.6vw,2.35rem);line-height:1.08;letter-spacing:-.04em;margin:10px 0}
+.olympiad-hero-copy h3 span{color:var(--pink)}
+.olympiad-hero-copy p{margin:0;font-size:14px}
+.subject-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;min-width:0}
+.subject-tile{background:#111722d9;border:1px solid #3a4351;border-radius:10px;padding:14px;min-height:86px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.subject-mark{font-family:Georgia,serif;font-size:26px;line-height:1.1;font-weight:700;color:var(--pink)}
+.subject-name{font-size:13px;font-weight:700;color:var(--ink)}
+.category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.format-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mini-panel{padding:17px;background:#121a25;border:1px solid var(--stroke);border-radius:10px;display:flex;flex-direction:column;gap:6px}
+.mini-panel strong{font-size:16px;color:var(--ink)}
+.mini-panel p{margin:0;font-size:14px}
+.mini-panel small{font-size:12px;color:#9daec4}
+.mini-panel .format-meta{color:var(--pink);font-weight:700;margin-top:4px}
+.matrix-table th:not(:first-child),.matrix-table td:not(:first-child){text-align:center}
+.matrix-yes{color:#91e6bb!important;font-weight:700}
+.matrix-no{color:#8794a7!important}
+.side-facts{display:grid;gap:8px;margin:14px 0 16px;font-size:13px}
+.side-facts div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.side-facts dt{color:var(--muted)}
+.side-facts dd{margin:0;font-weight:700;color:var(--ink);text-align:right}
+.side-resources,.side-extra{border-top:1px solid var(--stroke);margin-top:16px;padding-top:14px}
+.side-resources-title{font-size:11px;letter-spacing:.08em;color:#a8b7ca;text-transform:uppercase;font-weight:750;margin-bottom:8px}
+.side-resource-item{margin-bottom:8px}
+.side-resource-item small{display:block;text-align:center;font-size:11px;color:#a6b4c7;margin-top:4px}
+.side-extra-strong{font-weight:700;color:var(--ink);margin-bottom:2px}
+@media(max-width:690px){.segment-facts.three,.category-grid,.format-grid{grid-template-columns:1fr}.olympiad-hero{flex-direction:column;align-items:stretch}.olympiad-hero-copy{max-width:100%}}
